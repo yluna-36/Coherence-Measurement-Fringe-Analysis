@@ -1,0 +1,12 @@
+# 核心策略：忽略所有文件，只白名单保留代码
+*
+!*/
+!*.py
+!README.md
+!.gitignore
+!requirements.txt
+
+# 明确排除大型环境和缓存（双重保险）
+.venv/
+__pycache__/
+*.py[cod]
