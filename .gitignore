@@ -10,3 +10,7 @@
 .venv/
 __pycache__/
 *.py[cod]
+
+# Local mirror produced by the extraction helper
+/Extracted_Python_Code/*
+!/Extracted_Python_Code/extract_py_files.py

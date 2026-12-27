@@ -14,3 +14,15 @@
 
 ## 快速开始
 主要分析脚本位于 `代码/Double-Slit-Fringe-Fitting-main/` 目录下。
+
+## 运行与旧目录兼容
+
+日常分析直接在原目录进行。双缝仿真示例为 [quick_test_asymmetric_slit.py](quick_test_asymmetric_slit.py)，需要 NumPy、Matplotlib 和 diffractio。请在独立的工作目录中运行，避免覆盖同名图像。依赖实验数据的拟合脚本仍需自行提供输入文件。
+
+以前的 `Extracted_Python_Code/` 是一份 Python 文件镜像。若本地启动项或笔记本仍使用这个路径，可在仓库根目录执行以下命令。
+
+```bash
+python Extracted_Python_Code/extract_py_files.py
+```
+
+只需 Python 3 标准库。工具按原层级补齐缺少的文件，跳过相同副本。若发现本地修改，会列出冲突并以非零状态退出，原文件保持不变。重新生成的镜像不会纳入 Git。更新源码后如需同步，请先备份并移走本地有差异的副本，再重新运行命令。
